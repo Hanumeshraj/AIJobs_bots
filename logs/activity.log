@@ -1,0 +1,417 @@
+2026-05-14T18:02:22.189Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:02:27.008Z [INFO] Opening Naukri.com...
+2026-05-14T18:02:57.207Z [ERROR] ❌ Login failed: page.goto: Timeout 30000ms exceeded.
+Call log:
+[2m  - navigating to "https://www.naukri.com/nlogin/login", waiting until "load"[22m
+
+2026-05-14T18:02:58.880Z [ERROR] ❌ Bot failed: Cannot destructure property 'browser' of '(intermediate value)' as it is undefined.
+2026-05-14T18:06:07.664Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:06:10.382Z [ERROR] ❌ Login failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:06:18.808Z [ERROR] ❌ Bot failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:07:58.501Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:08:06.260Z [ERROR] ❌ Login failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:08:09.956Z [ERROR] ❌ Bot failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:09:00.057Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:09:01.366Z [ERROR] ❌ Login failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:09:04.789Z [ERROR] ❌ Bot failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:11:02.630Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:11:04.487Z [ERROR] ❌ Login failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:11:07.632Z [ERROR] ❌ Bot failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:16:25.779Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:16:27.333Z [ERROR] ❌ Login failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:16:30.728Z [ERROR] ❌ Bot failed: NAUKRI_EMAIL or NAUKRI_PASSWORD missing in .env
+2026-05-14T18:28:01.423Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:28:02.897Z [INFO] Opening Naukri.com...
+2026-05-14T18:28:07.134Z [INFO] Entering credentials...
+2026-05-14T18:28:46.267Z [ERROR] ❌ Login failed: page.waitForNavigation: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "domcontentloaded"
+============================================================
+2026-05-14T18:28:46.834Z [ERROR] ❌ Bot failed: page.waitForNavigation: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "domcontentloaded"
+============================================================
+2026-05-14T18:31:05.281Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:31:06.611Z [INFO] Opening Naukri.com...
+2026-05-14T18:31:11.466Z [INFO] Entering credentials...
+2026-05-14T18:31:18.381Z [INFO] Waiting for login response...
+2026-05-14T18:32:18.412Z [ERROR] ❌ Login failed: page.waitForURL: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/naukri.com/**" until "load"
+============================================================
+2026-05-14T18:32:19.286Z [ERROR] ❌ Bot failed: page.waitForURL: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/naukri.com/**" until "load"
+============================================================
+2026-05-14T18:33:12.174Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:33:13.436Z [INFO] Opening Naukri.com...
+2026-05-14T18:33:17.867Z [INFO] Entering credentials...
+2026-05-14T18:33:50.043Z [ERROR] ❌ Login failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button[type="Login"]')[22m
+
+2026-05-14T18:33:50.711Z [ERROR] ❌ Bot failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button[type="Login"]')[22m
+
+2026-05-14T18:36:46.010Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:36:47.278Z [INFO] Opening Naukri.com...
+2026-05-14T18:36:51.542Z [INFO] Entering credentials...
+2026-05-14T18:36:54.854Z [INFO] Waiting for login response...
+2026-05-14T18:37:54.864Z [ERROR] ❌ Login failed: page.waitForURL: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/naukri.com/**" until "load"
+  navigated to "https://www.naukri.com/nlogin/login"
+  navigated to "https://www.naukri.com/nlogin/login"
+============================================================
+2026-05-14T18:37:55.590Z [ERROR] ❌ Bot failed: page.waitForURL: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/naukri.com/**" until "load"
+  navigated to "https://www.naukri.com/nlogin/login"
+  navigated to "https://www.naukri.com/nlogin/login"
+============================================================
+2026-05-14T18:39:16.041Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:39:17.409Z [INFO] Opening Naukri.com...
+2026-05-14T18:39:21.039Z [INFO] Entering credentials...
+2026-05-14T18:39:52.765Z [ERROR] ❌ Login failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+[2m    - waiting for" https://www.naukri.com/mnjuser/homepage" navigation to finish...[22m
+[2m    - navigated to "https://www.naukri.com/mnjuser/homepage"[22m
+
+2026-05-14T18:39:53.807Z [ERROR] ❌ Bot failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+[2m    - waiting for" https://www.naukri.com/mnjuser/homepage" navigation to finish...[22m
+[2m    - navigated to "https://www.naukri.com/mnjuser/homepage"[22m
+
+2026-05-14T18:41:07.419Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:41:08.813Z [INFO] Opening Naukri.com...
+2026-05-14T18:41:12.225Z [INFO] Entering credentials...
+2026-05-14T18:41:43.675Z [ERROR] ❌ Login failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+
+2026-05-14T18:41:44.422Z [ERROR] ❌ Bot failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+
+2026-05-14T18:42:14.233Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:42:15.465Z [INFO] Opening Naukri.com...
+2026-05-14T18:42:18.763Z [INFO] Entering credentials...
+2026-05-14T18:42:50.914Z [ERROR] ❌ Login failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.login')[22m
+
+2026-05-14T18:42:51.479Z [ERROR] ❌ Bot failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.login')[22m
+
+2026-05-14T18:44:35.077Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:44:36.428Z [INFO] Opening Naukri.com...
+2026-05-14T18:44:39.746Z [INFO] Entering credentials...
+2026-05-14T18:44:54.752Z [ERROR] ❌ Login failed: page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.login-layer') to be visible[22m
+
+2026-05-14T18:44:55.501Z [ERROR] ❌ Bot failed: page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.login-layer') to be visible[22m
+
+2026-05-14T18:45:50.608Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:45:51.754Z [INFO] Opening Naukri.com...
+2026-05-14T18:45:55.293Z [INFO] Opening login form...
+2026-05-14T18:45:59.372Z [INFO] Entering credentials...
+2026-05-14T18:46:14.386Z [ERROR] ❌ Login failed: page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.login-layer') to be visible[22m
+
+2026-05-14T18:46:15.298Z [ERROR] ❌ Bot failed: page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('.login-layer') to be visible[22m
+
+2026-05-14T18:47:43.934Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:47:45.034Z [INFO] Opening Naukri.com...
+2026-05-14T18:47:48.247Z [INFO] Taking screenshot to debug...
+2026-05-14T18:47:51.366Z [INFO] Screenshot saved as debug.png
+2026-05-14T18:47:51.366Z [INFO] Current URL: https://www.naukri.com/nlogin/login
+2026-05-14T18:47:51.425Z [INFO] Found inputs: [
+  {
+    "type": "text",
+    "id": "",
+    "class": "suggestor-input ",
+    "placeholder": "Enter keyword / designation / companies"
+  },
+  {
+    "type": "text",
+    "id": "experienceDD",
+    "class": "ddInput nonSearched",
+    "placeholder": "Select experience"
+  },
+  {
+    "type": "text",
+    "id": "",
+    "class": "suggestor-input ",
+    "placeholder": "Enter location"
+  },
+  {
+    "type": "text",
+    "id": "usernameField",
+    "class": "",
+    "placeholder": "Enter Email ID / Username"
+  },
+  {
+    "type": "password",
+    "id": "passwordField",
+    "class": "pr-60",
+    "placeholder": "Enter Password"
+  }
+]
+2026-05-14T18:47:51.434Z [INFO] Found buttons: [
+  {
+    "type": "submit",
+    "class": "nI-gNb-sb__icon-wrapper",
+    "text": ""
+  },
+  {
+    "type": "submit",
+    "class": "waves-effect waves-light btn-large btn-block btn-bold blue-btn textTransform",
+    "text": "Login"
+  },
+  {
+    "type": "submit",
+    "class": "waves-effect waves-light btn-large btn-block btn-bold otpButton textTransform",
+    "text": "Use OTP to Login"
+  }
+]
+2026-05-14T18:47:51.435Z [ERROR] ❌ Bot failed: Cannot read properties of undefined (reading 'browser')
+2026-05-14T18:51:17.107Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:51:17.113Z [ERROR] ❌ Bot failed: loginNaukri is not a function
+2026-05-14T18:55:23.472Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:55:24.815Z [INFO] Opening Naukri.com...
+2026-05-14T18:55:28.851Z [INFO] Entering credentials...
+2026-05-14T18:56:03.265Z [ERROR] ❌ Login failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+
+2026-05-14T18:56:03.934Z [ERROR] ❌ Bot failed: page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('button.loginButton')[22m
+
+2026-05-14T18:57:10.842Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T18:57:12.292Z [INFO] Opening Naukri.com...
+2026-05-14T18:57:15.907Z [INFO] Entering credentials...
+2026-05-14T18:57:20.221Z [INFO] Clicking login button...
+2026-05-14T18:57:20.471Z [INFO] Waiting for login response...
+2026-05-14T18:57:24.491Z [INFO] ✅ Logged in successfully!
+2026-05-14T18:57:24.492Z [INFO] 🔍 Searching for Data Engineer jobs in Bangalore...
+2026-05-14T18:57:29.084Z [INFO] 📋 Found 0 jobs
+2026-05-14T18:57:29.084Z [INFO] 🎯 Total Applied Today: 0
+2026-05-14T18:57:29.999Z [INFO] 🛑 Browser closed.
+2026-05-14T19:03:10.477Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T19:03:11.856Z [INFO] Opening Naukri.com...
+2026-05-14T19:03:15.158Z [INFO] Entering credentials...
+2026-05-14T19:03:19.468Z [INFO] Clicking login button...
+2026-05-14T19:03:19.674Z [INFO] Waiting for login response...
+2026-05-14T19:03:23.755Z [INFO] ✅ Logged in successfully!
+2026-05-14T19:03:23.756Z [INFO] 🔍 Searching: Data Engineer | Bangalore | Exp: 4-5 yrs
+2026-05-14T19:03:28.711Z [INFO] 📋 Found 20 jobs for Data Engineer in Bangalore
+2026-05-14T19:03:34.765Z [INFO] ✅ Applied 1/50: Data Engineer | Exp: 3-5 Yrs
+2026-05-14T19:03:43.398Z [INFO] ✅ Applied 2/50: ServiceNow CMDB/Data Engineer | Exp: 4-9 Yrs
+2026-05-14T19:03:50.619Z [INFO] ✅ Applied 3/50: ServiceNow CMDB/Data Engineer | Exp: 4-8 Yrs
+2026-05-14T19:03:57.502Z [INFO] ✅ Applied 4/50: ServiceNow CMDB/Data Engineer | Exp: 4-8 Yrs
+2026-05-14T19:04:04.029Z [INFO] ✅ Applied 5/50: Data Engineer (Microsoft Fabric Experience) | Exp: 3-4 Yrs
+2026-05-14T19:04:10.472Z [INFO] ✅ Applied 6/50: Data Engineer with Fabric | Exp: 1-8 Yrs
+2026-05-14T19:04:18.643Z [INFO] ✅ Applied 7/50: Data Engineer | Exp: 2-5 Yrs
+2026-05-14T19:04:25.966Z [INFO] ✅ Applied 8/50: Data Engineer | Exp: 4-6 Yrs
+2026-05-14T19:04:35.631Z [INFO] ✅ Applied 9/50: Data Engineer | Exp: 3-5 Yrs
+2026-05-14T19:04:42.094Z [INFO] ✅ Applied 10/50: Data Engineer | Exp: 3-5 Yrs
+2026-05-14T19:04:48.529Z [INFO] ✅ Applied 11/50: Data Engineer | Exp: 4-9 Yrs
+2026-05-14T19:04:55.579Z [INFO] ✅ Applied 12/50: Data Engineer | Exp: 4-8 Yrs
+2026-05-14T19:05:01.732Z [INFO] ✅ Applied 13/50: Data Engineer - Python Backend | Exp: 2-4 Yrs
+2026-05-14T19:05:07.909Z [INFO] ✅ Applied 14/50: Data Engineer | Exp: 2-4 Yrs
+2026-05-14T19:05:15.355Z [INFO] ✅ Applied 15/50: Data Engineer | Exp: 2-4 Yrs
+2026-05-14T19:05:21.841Z [INFO] ✅ Applied 16/50: Data Engineer | Exp: 2-4 Yrs
+2026-05-14T19:05:28.964Z [INFO] ✅ Applied 17/50: Data Engineer | Exp: 2-4 Yrs
+2026-05-14T19:05:32.172Z [ERROR] ❌ Error on job: page.waitForTimeout: Target page, context or browser has been closed
+2026-05-14T19:05:32.229Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:05:32.233Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:05:32.248Z [INFO] 🔍 Searching: Data Engineer | Remote | Exp: 4-5 yrs
+2026-05-14T19:05:32.255Z [ERROR] ❌ Job search failed: page.goto: Target page, context or browser has been closed
+2026-05-14T19:05:34.745Z [INFO] 🛑 Browser closed.
+2026-05-14T19:13:30.164Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T19:13:31.648Z [INFO] Opening Naukri.com...
+2026-05-14T19:13:35.469Z [INFO] Entering credentials...
+2026-05-14T19:13:39.537Z [INFO] Clicking login button...
+2026-05-14T19:13:39.740Z [INFO] Waiting for login response...
+2026-05-14T19:13:43.981Z [INFO] ✅ Logged in successfully!
+2026-05-14T19:13:44.008Z [INFO] 📊 Already applied today: 0/50
+2026-05-14T19:13:44.013Z [INFO] 🔍 Searching: Data Engineer | Bangalore | Exp: 4-15 yrs
+2026-05-14T19:13:48.500Z [INFO] 📋 Found 19 jobs for Data Engineer in Bangalore
+2026-05-14T19:13:54.325Z [INFO] ✅ Applied 1/50: Data Engineer (Microsoft Fabric Experience) @ Intellicredence
+2026-05-14T19:14:00.589Z [INFO] ✅ Applied 2/50: Data Engineer @ Synechron
+2026-05-14T19:14:06.955Z [INFO] ✅ Applied 3/50: Data Engineer @ Ahana Systems & Solutions
+2026-05-14T19:14:12.977Z [INFO] ✅ Applied 4/50: Data Engineer - Python Backend @ Krazy Bee Services
+2026-05-14T19:14:14.091Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:14.118Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:16.747Z [INFO] ⏭️ Skipped (external apply button): Data Analyst / Data Engineer @ Hireflex247
+2026-05-14T19:14:16.864Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:16.922Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:16.960Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:17.009Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:17.045Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:17.075Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:17.107Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:17.133Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:23.325Z [INFO] ✅ Applied 5/50: Data Engineer @ wits inovation lab
+2026-05-14T19:14:30.666Z [INFO] ✅ Applied 6/50: Data Engineer @ TP
+2026-05-14T19:14:31.816Z [INFO] 🚫 Skipped blocked company: Accenture | Data Engineer
+2026-05-14T19:14:34.422Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Aliaxis
+2026-05-14T19:14:34.539Z [INFO] 🔍 Searching: Data Engineer | Remote | Exp: 4-15 yrs
+2026-05-14T19:14:38.034Z [INFO] 📋 Found 20 jobs for Data Engineer in Remote
+2026-05-14T19:14:40.683Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ phData
+2026-05-14T19:14:43.551Z [INFO] ⏭️ Skipped (external apply button): Looker Data Engineer (Contract) @ Tech Holding
+2026-05-14T19:14:46.319Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Irth Solutions
+2026-05-14T19:14:49.159Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Think Future
+2026-05-14T19:14:52.087Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ NS Global Corporation
+2026-05-14T19:14:55.681Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Technomile
+2026-05-14T19:14:58.501Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Hipaas Infotech
+2026-05-14T19:15:01.887Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Digicodes
+2026-05-14T19:15:05.835Z [INFO] ⏭️ Skipped (external apply button): AI Data Engineer @ Rockstar Recruiter Llc
+2026-05-14T19:15:08.850Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Prop Solutions4u
+2026-05-14T19:15:11.976Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Chargebee
+2026-05-14T19:15:15.991Z [INFO] ⏭️ Skipped (external apply button): Fullstack Data Engineer @ Codvo
+2026-05-14T19:15:19.092Z [INFO] ⏭️ Skipped (external apply button): Data Engineer (Python and SQL) @ Infraveo Technologies
+2026-05-14T19:15:21.778Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Remotestar
+2026-05-14T19:15:24.877Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Numentica
+2026-05-14T19:15:27.667Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Adya Wifi Metering
+2026-05-14T19:15:30.782Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Egen
+2026-05-14T19:15:33.886Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ i2e Consulting
+2026-05-14T19:15:36.643Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Panapps
+2026-05-14T19:15:39.630Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Indium Software
+2026-05-14T19:15:39.714Z [INFO] 🔍 Searching: Azure Data Engineer | Bangalore | Exp: 4-15 yrs
+2026-05-14T19:15:43.160Z [INFO] 📋 Found 20 jobs for Azure Data Engineer in Bangalore
+2026-05-14T19:15:49.083Z [INFO] ✅ Applied 7/50: Azure Data Engineer (With Strong Python) @ Coforge
+2026-05-14T19:15:50.270Z [INFO] 🚫 Skipped blocked company: HARMAN India | Software Engineer - Azure Data engineer
+2026-05-14T19:15:50.330Z [INFO] 🚫 Skipped blocked company: Tata Consultancy Services | Walk-in || Azure Databricks- data Engineer
+2026-05-14T19:15:50.416Z [INFO] 🚫 Skipped blocked company: Tata Consultancy Services | Azure Data Fabric Engineer
+2026-05-14T19:15:50.748Z [INFO] 🚫 Skipped blocked company: Tata Consultancy Services | Azure Data Engineer - 15th April- Virtual Interview
+2026-05-14T19:15:53.515Z [INFO] ⏭️ Skipped (external apply button): Data Engineer-Data Platforms-Azure @ IBM
+2026-05-14T19:15:56.227Z [INFO] ⏭️ Skipped (external apply button): Data Engineer-Data Platforms-Azure @ IBM
+2026-05-14T19:15:58.907Z [INFO] ⏭️ Skipped (external apply button): Data Engineer-Data Platforms-Azure @ IBM
+2026-05-14T19:15:59.203Z [INFO] 🚫 Skipped blocked company: Tata Consultancy Services | Azure Data Engineer
+2026-05-14T19:16:02.049Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer @ Diverse Lynx
+2026-05-14T19:16:07.546Z [INFO] ✅ Applied 8/50: Azure Data Engineer @ Infogain
+2026-05-14T19:16:11.231Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer @ Clifyx Technology
+2026-05-14T19:16:13.963Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer @ Stratonik
+2026-05-14T19:16:16.670Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer - Quantaleap @ Quantaleap
+2026-05-14T19:16:19.449Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer - Dai @ Conneqt
+2026-05-14T19:16:22.199Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer @ Conneqt
+2026-05-14T19:16:29.428Z [INFO] ✅ Applied 9/50: Azure Data Engineer @ Spes Manning
+2026-05-14T19:16:35.328Z [INFO] ✅ Applied 10/50: Azure Data Engineer @ BCT Consulting Private Limited
+2026-05-14T19:16:42.671Z [INFO] ✅ Applied 11/50: Azure Data Engineer @ IT Company
+2026-05-14T19:16:46.261Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer @ Millennium Ims
+2026-05-14T19:16:46.368Z [INFO] 🔍 Searching: Azure Data Engineer | Remote | Exp: 4-15 yrs
+2026-05-14T19:16:49.999Z [INFO] 📋 Found 20 jobs for Azure Data Engineer in Remote
+2026-05-14T19:16:52.769Z [INFO] ⏭️ Skipped (external apply button): Azure Data Engineer, Pan India @ Third Eye Consulting
+2026-05-14T19:16:55.379Z [INFO] ⏭️ Skipped (external apply button): Data Engineer - Azure Data and AI @ Radiatechs
+2026-05-14T19:16:57.942Z [INFO] ⏭️ Skipped (external apply button): MLOps / LLMOps Engineer @ Irth Solutions
+2026-05-14T19:17:00.590Z [INFO] ⏭️ Skipped (external apply button): SIEM Engineer @ Teladoc Health
+2026-05-14T19:17:03.400Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ phData
+2026-05-14T19:17:06.218Z [INFO] ⏭️ Skipped (external apply button): ML / LLM Engineer @ Codvo
+2026-05-14T19:17:08.772Z [INFO] ⏭️ Skipped (external apply button): Data Architect @ AXD
+2026-05-14T19:17:11.326Z [INFO] ⏭️ Skipped (external apply button): AI/ML & Prompt Engineer LLM, RAG & Voice Agent @ Quantum Loop Ai
+2026-05-14T19:17:13.937Z [INFO] ⏭️ Skipped (external apply button): Software Development Engineer II @ CSG
+2026-05-14T19:17:16.532Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Irth Solutions
+2026-05-14T19:17:19.095Z [INFO] ⏭️ Skipped (external apply button): Data analyst,Pan India @ Z2plus Placement & Security Agency Pvt. Ltd.
+2026-05-14T19:17:21.762Z [INFO] ⏭️ Skipped (external apply button): Associate Principal Engineer, ETL @ Nagarro
+2026-05-14T19:17:24.346Z [INFO] ⏭️ Skipped (external apply button): Azure Integration Services Developer @ Spice Technology Group
+2026-05-14T19:17:26.940Z [INFO] ⏭️ Skipped (external apply button): Senior Software Engineer - Product @ Infraveo Technologies
+2026-05-14T19:17:29.648Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Abotts Inc
+2026-05-14T19:17:32.316Z [INFO] ⏭️ Skipped (external apply button): Database Support Engineer @ Timescale
+2026-05-14T19:17:34.941Z [INFO] ⏭️ Skipped (external apply button): Enterprise Data Solutions Engineer @ Sumtotal Systems
+2026-05-14T19:17:37.488Z [INFO] ⏭️ Skipped (external apply button): Software Engineer II @ Precision For Medicine
+2026-05-14T19:17:40.186Z [INFO] ⏭️ Skipped (external apply button): Software Engineer II @ Precision Medicine Group
+2026-05-14T19:17:43.012Z [INFO] ⏭️ Skipped (external apply button): Python Backend Engineer @ Lincoln International
+2026-05-14T19:17:43.101Z [INFO] 🔍 Searching: Power BI Developer | Bangalore | Exp: 4-15 yrs
+2026-05-14T19:17:46.869Z [INFO] 📋 Found 22 jobs for Power BI Developer in Bangalore
+2026-05-14T19:17:49.420Z [INFO] ⏭️ Skipped (external apply button): Full Stack Power BI Developer Supply Chain @ CGI
+2026-05-14T19:17:56.241Z [INFO] ✅ Applied 12/50: Power Bi Developer @ Protiviti India
+2026-05-14T19:17:57.406Z [INFO] 🚫 Skipped blocked company: Tata Consultancy Services | Power Bi Developer - 19 March (Thursday)- Virtual Interview-Pan India
+2026-05-14T19:18:02.405Z [INFO] ✅ Applied 13/50: Power Bi Developer @ Arissa India
+2026-05-14T19:18:08.453Z [INFO] ✅ Applied 14/50: Power Bi Developer @ Magellanic Cloud
+2026-05-14T19:18:12.010Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Global Foundries Inc
+2026-05-14T19:18:14.656Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Diverse Lynx
+2026-05-14T19:18:17.277Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Intralog Automation
+2026-05-14T19:18:23.727Z [INFO] ✅ Applied 15/50: Power BI Developer @ Leading Client
+2026-05-14T19:18:29.635Z [INFO] ✅ Applied 16/50: Power BI Developer | (1-3yrs) (3+yrs) | Pune/ Bangalore @ Reputed MNC
+2026-05-14T19:18:35.694Z [INFO] ✅ Applied 17/50: Power Bi Developer @ Global Information Systems Technology (GIST
+2026-05-14T19:18:41.672Z [INFO] ✅ Applied 18/50: Power Bi Developer @ Tredence
+2026-05-14T19:18:45.205Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Metaplore Solutions
+2026-05-14T19:18:47.866Z [INFO] ⏭️ Skipped (external apply button): Power Apps Power BI Developer @ Thoucentric
+2026-05-14T19:18:50.455Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ MJC Globaltech
+2026-05-14T19:18:53.129Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Diverse Lynx
+2026-05-14T19:18:57.962Z [INFO] ✅ Applied 19/50: Power Bi Developer @ Bahwan CyberTek
+2026-05-14T19:19:06.902Z [INFO] ✅ Applied 20/50: Power Platform Developer ( Power Bi Developer) @ Leading Client
+2026-05-14T19:19:17.004Z [INFO] ✅ Applied 21/50: Power BI Developer ( Paginated Reports) @ Leading Client
+2026-05-14T19:19:26.872Z [INFO] ✅ Applied 22/50: Power BI Developer @ Leading Client
+2026-05-14T19:19:27.992Z [INFO] 🔍 Searching: Power BI Developer | Remote | Exp: 4-15 yrs
+2026-05-14T19:19:31.439Z [INFO] 📋 Found 20 jobs for Power BI Developer in Remote
+2026-05-14T19:19:34.034Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer,Pan India @ Virtualware Innovations
+2026-05-14T19:19:36.548Z [INFO] ⏭️ Skipped (external apply button): Power-BI Developers @ Airo Digital Labs
+2026-05-14T19:19:39.092Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Virtualware Innovations
+2026-05-14T19:19:41.848Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Abotts Inc
+2026-05-14T19:19:44.528Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ PAN It Global
+2026-05-14T19:19:47.161Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Airo Digital Labs
+2026-05-14T19:19:49.759Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Citta Solutions
+2026-05-14T19:19:52.450Z [INFO] ⏭️ Skipped (external apply button): Power BI Developer @ Ovitech Solutions
+2026-05-14T19:19:55.135Z [INFO] ⏭️ Skipped (external apply button): BI Developer/Analytics Engineer Power BI @ Radiatechs
+2026-05-14T19:19:57.754Z [INFO] ⏭️ Skipped (external apply button): React js developer (Power BI) @ TechBiz Global
+2026-05-14T19:20:00.368Z [INFO] ⏭️ Skipped (external apply button): Business Analyst @ Venture Smarter
+2026-05-14T19:20:03.207Z [INFO] ⏭️ Skipped (external apply button): Senior C # Developer @ innovation incubator
+2026-05-14T19:20:05.780Z [INFO] ⏭️ Skipped (external apply button): PowerApps Application Developer @ Routeget Technologies
+2026-05-14T19:20:08.336Z [INFO] ⏭️ Skipped (external apply button): Power Platform Developer @ Betatest Solutions
+2026-05-14T19:20:11.012Z [INFO] ⏭️ Skipped (external apply button): Data Engineer @ Numentica
+2026-05-14T19:20:13.664Z [INFO] ⏭️ Skipped (external apply button): Senior Developer - Power Apps @ Vitana
+2026-05-14T19:20:16.217Z [INFO] ⏭️ Skipped (external apply button): Senior Data Engineer @ Infraveo Technologies
+2026-05-14T19:20:18.800Z [INFO] ⏭️ Skipped (external apply button): Dynamic 365 CRM Professional @ Logic Planet
+2026-05-14T19:20:21.390Z [INFO] ⏭️ Skipped (external apply button): Power Apps / Power Automate Developer @ Panapps
+2026-05-14T19:20:23.916Z [INFO] ⏭️ Skipped (external apply button): Business Intelligence ( BI ) Developer @ Efforts Solutions
+2026-05-14T19:20:23.968Z [INFO] 🔍 Searching: Fabric Developer | Bangalore | Exp: 4-15 yrs
+2026-05-14T19:20:27.405Z [INFO] 📋 Found 20 jobs for Fabric Developer in Bangalore
+2026-05-14T19:20:29.856Z [INFO] ⏭️ Skipped (external apply button): Fabric Developer @ Clifyx Technology
+2026-05-14T19:20:32.442Z [INFO] ⏭️ Skipped (external apply button): Lead Developer - Fabric/Power BI @ Merative
+2026-05-14T19:20:37.444Z [INFO] ✅ Applied 23/50: Data Warehouse Developer @ CGI
+2026-05-14T19:20:43.191Z [INFO] ✅ Applied 24/50: Data Engineer (Microsoft Fabric Experience) @ Intellicredence
+2026-05-14T19:20:44.273Z [INFO] 🚫 Skipped blocked company: Accenture | Application Developer
+2026-05-14T19:20:44.303Z [INFO] 🚫 Skipped blocked company: Accenture | Data Platform Engineer
+2026-05-14T19:20:44.345Z [INFO] 🚫 Skipped blocked company: Accenture | Data Platform Engineer
+2026-05-14T19:20:50.486Z [INFO] ✅ Applied 25/50: Infinity Developer @ Tsolitss India
+2026-05-14T19:20:51.553Z [INFO] 🚫 Skipped blocked company: Accenture | Solution Architect
+2026-05-14T19:20:51.581Z [INFO] 🚫 Skipped blocked company: Accenture | Technology Architect
+2026-05-14T19:20:54.172Z [INFO] ⏭️ Skipped (external apply button): Sr. Software Engineer - Power BI @ Yash Technologies
+2026-05-14T19:20:57.574Z [ERROR] ❌ Error on job: page.waitForTimeout: Target page, context or browser has been closed
+2026-05-14T19:20:57.590Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.613Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.637Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.739Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.752Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.757Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.764Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.768Z [ERROR] ❌ Error on job: elementHandle.$: Target page, context or browser has been closed
+2026-05-14T19:20:57.769Z [INFO] 🔍 Searching: Fabric Developer | Remote | Exp: 4-15 yrs
+2026-05-14T19:20:57.770Z [ERROR] ❌ Job search failed: page.goto: Target page, context or browser has been closed
+2026-05-14T19:20:58.579Z [INFO] 🛑 Browser closed.
+2026-05-14T19:27:31.923Z [INFO] ⏰ Bot started — running now and scheduling 10 AM daily...
+2026-05-14T19:27:31.927Z [INFO] 🤖 Starting Naukri Job Bot...
+2026-05-14T19:27:32.656Z [INFO] ✅ Scheduler active — bot will auto-run every day at 10:00 AM
+2026-05-14T19:27:32.657Z [INFO] 💡 Keep this terminal open to maintain the schedule
+2026-05-14T19:27:33.852Z [INFO] Opening Naukri.com...
+2026-05-14T19:27:37.229Z [INFO] Entering credentials...
+2026-05-14T19:27:41.498Z [INFO] Clicking login button...
+2026-05-14T19:27:41.746Z [INFO] Waiting for login response...
+2026-05-14T19:27:45.968Z [INFO] ✅ Logged in successfully!
+2026-05-14T19:27:45.973Z [INFO] 📊 Already applied today: 25/15
+2026-05-14T19:27:45.983Z [INFO] 🛑 Max limit reached: 15 jobs
+2026-05-14T19:27:47.418Z [INFO] 📸 Summary screenshot saved: C:\Hanumeshjob\screenshots\summary-2026-05-14.png
+2026-05-14T19:27:48.601Z [INFO] 🛑 Browser closed.

@@ -1,0 +1,63 @@
+module.exports = {
+  // Multiple job titles
+  jobTitles: [
+    "Data Engineer",
+    "Azure Data Engineer",
+    "Power BI Developer",
+    "Fabric Developer",
+    "PySpark Developer",
+    "ETL Developer",
+    "Data Analyst",
+  ],
+
+  // Multiple locations
+  locations: [
+    "Bangalore",
+    "Remote",
+  ],
+
+  // Skills to match
+  skills: [
+    "Python",
+    "Azure Data Factory",
+    "PySpark",
+    "Microsoft Fabric",
+    "Power BI",
+    "SQL",
+  ],
+
+  // Experience
+  minExperience: 4,
+  maxExperience: 15,
+
+  // ❌ Companies to skip
+  blockedCompanies: [
+    "tcs",
+    "tata consultancy",
+    "accenture",
+    "capgemini",
+    "harman",
+  ],
+
+  // ✅ Answers to common apply questions
+  answers: {
+    totalExperience: "4",
+    relevantExperience: "4",
+    azure: "3",
+    sql: "3",
+    databricks: "3",
+    powerbi: "3",
+    dataAnalyst: "3",
+    currentCTC: "5",
+    expectedCTC: "11",
+    noticePeriod: "0",
+    currentLocation: "Bangalore",
+    preferredLocation: "Bangalore",
+  },
+
+  // Max jobs per day
+  maxApplyPerDay: 15,
+
+  // Cron - 9 AM daily
+  applyTime: "0 9 * * *",
+};
